@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>免费开源的 macOS 解压工具 · 原生 Swift · 隐私优先 · 社区驱动</strong><br>
-  <em>支持 ZIP / TAR.GZ / TAR.XZ 格式解压</em>
+  <em>支持 ZIP / TAR / GZ 格式解压</em>
 </p>
 
 ---
@@ -33,8 +33,8 @@ macOS 上的大多数解压工具都存在以下问题：
 | 格式 | 读取 | 写入 | 加密 |
 |--------|------|-------|---------|
 | ZIP | ✅ | ❌ | ❌ |
-| TAR.GZ | ✅ | ❌ | ❌ |
-| TAR.XZ | ✅ | ❌ | ❌ |
+| TAR | ✅ | ❌ | ❌ |
+| GZ | ✅ | ❌ | ❌ |
 
 ### 额外功能
 
@@ -164,6 +164,6 @@ MacUnzip-Lite **永久免费**,但 Pro 版本资助开发。如果您喜欢使�
 
 ⚡ 原生性能 · 🛡️ 安全优先 · 💯 开源免费
 
-[下载最新版本](https://github.com/smkzw/MacUnzip-Lite/releases/latest) | [升级到 Pro](https://gerymk.qd.je/)
+[从源码构建](#-安装) | [升级到 Pro](https://gerymk.qd.je/)
 
 </div>
