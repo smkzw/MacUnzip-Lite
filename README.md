@@ -3,6 +3,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/smkzw/MacUnzip-Lite.svg)](https://github.com/smkzw/MacUnzip-Lite/stargazers)
 [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-macOS_26+-lightgray.svg)](#)
+[![Arch](https://img.shields.io/badge/arch-Apple_Silicon-orange.svg)](#)
 [![Swift](https://img.shields.io/badge/Swift-6.2-orange.svg)](#)
 
 <p align="center">
@@ -73,7 +74,7 @@ cd MacUnzip-Lite
 open MacUnzipLite.xcodeproj
 ```
 
-在 Xcode 26+:
+在 Xcode 26+（需要 Apple Silicon Mac）:
 1. 选择 scheme `MacUnzipLite`
 2. 选择你的 Mac 为目标
 3. 按下 ⌘R 构建运行
