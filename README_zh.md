@@ -57,26 +57,20 @@ macOS 上的大多数解压工具都存在以下问题：
 
 ---
 
-## Pro 版实机截图
+## Pro 版界面预览
 
 MacUnzip **Pro** 是功能完整的商业版本。以下是升级后你将获得的体验：
 
-### 欢迎界面
+### 压缩包浏览器（深色模式）
 
 <p align="center">
-  <img src="Assets/screenshots/welcome.png" width="700" alt="MacUnzip Pro 欢迎界面">
+  <img src="Assets/screenshots/pro-browser-dark.svg" width="700" alt="MacUnzip Pro 压缩包浏览器 - 深色模式">
 </p>
 
-### 压缩包浏览器 + 媒体预览（深色模式）
+### 压缩包浏览器（浅色模式）
 
 <p align="center">
-  <img src="Assets/screenshots/media_dark.png" width="700" alt="MacUnzip Pro 压缩包浏览器 - 深色模式">
-</p>
-
-### 创建压缩包（6 种格式 + AES-256 加密）
-
-<p align="center">
-  <img src="Assets/screenshots/creation.png" width="700" alt="MacUnzip Pro 创建压缩包">
+  <img src="Assets/screenshots/pro-browser-light.svg" width="700" alt="MacUnzip Pro 压缩包浏览器 - 浅色模式">
 </p>
 
 ---

@@ -54,26 +54,20 @@ Most macOS archive tools are either bloated Electron wrappers (400 MB+ RAM), out
 
 ---
 
-## Pro Screenshots
+## Pro Interface Preview
 
 MacUnzip **Pro** is the full-featured commercial version. Here's what you get when you upgrade:
 
-### Welcome Screen
+### Archive Browser (Dark Mode)
 
 <p align="center">
-  <img src="Assets/screenshots/welcome.png" width="700" alt="MacUnzip Pro Welcome Screen">
+  <img src="Assets/screenshots/pro-browser-dark.svg" width="700" alt="MacUnzip Pro Archive Browser - Dark Mode">
 </p>
 
-### Archive Browser with Media Preview (Dark Mode)
+### Archive Browser (Light Mode)
 
 <p align="center">
-  <img src="Assets/screenshots/media_dark.png" width="700" alt="MacUnzip Pro Archive Browser - Dark Mode">
-</p>
-
-### Create Archives (6 Formats + AES-256 Encryption)
-
-<p align="center">
-  <img src="Assets/screenshots/creation.png" width="700" alt="MacUnzip Pro Create Archive">
+  <img src="Assets/screenshots/pro-browser-light.svg" width="700" alt="MacUnzip Pro Archive Browser - Light Mode">
 </p>
 
 ---

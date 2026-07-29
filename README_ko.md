@@ -56,26 +56,20 @@ macOS의 대부분의 압축 도구는 다음 문제를 가지고 있습니다:
 
 ---
 
-## Pro 스크린샷
+## Pro 인터페이스
 
 MacUnzip **Pro**는 전체 기능의 상용 버전입니다. 업그레이드 후 경험:
 
-### 웰컴 화면
+### 아카이브 브라우저 (다크 모드)
 
 <p align="center">
-  <img src="Assets/screenshots/welcome.png" width="700" alt="MacUnzip Pro 웰컴 화면">
+  <img src="Assets/screenshots/pro-browser-dark.svg" width="700" alt="MacUnzip Pro 아카이브 브라우저 - 다크 모드">
 </p>
 
-### 아카이브 브라우저 + 미디어 미리보기 (다크 모드)
+### 아카이브 브라우저 (라이트 모드)
 
 <p align="center">
-  <img src="Assets/screenshots/media_dark.png" width="700" alt="MacUnzip Pro 아카이브 브라우저 - 다크 모드">
-</p>
-
-### 아카이브 생성 (6가지 형식 + AES-256 암호화)
-
-<p align="center">
-  <img src="Assets/screenshots/creation.png" width="700" alt="MacUnzip Pro 아카이브 생성">
+  <img src="Assets/screenshots/pro-browser-light.svg" width="700" alt="MacUnzip Pro 아카이브 브라우저 - 라이트 모드">
 </p>
 
 ---

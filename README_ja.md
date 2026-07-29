@@ -53,26 +53,20 @@ macOS のアーカイブツールのほとんどは、Electron ラッパー（40
 
 ---
 
-## Pro スクリーンショット
+## Pro インターフェース
 
 MacUnzip **Pro** はフル機能の商用版です。アップグレード後の体験：
 
-### ウェルカム画面
+### アーカイブブラウザ（ダークモード）
 
 <p align="center">
-  <img src="Assets/screenshots/welcome.png" width="700" alt="MacUnzip Pro ウェルカム画面">
+  <img src="Assets/screenshots/pro-browser-dark.svg" width="700" alt="MacUnzip Pro アーカイブブラウザ - ダークモード">
 </p>
 
-### アーカイブブラウザ + メディアプレビュー（ダークモード）
+### アーカイブブラウザ（ライトモード）
 
 <p align="center">
-  <img src="Assets/screenshots/media_dark.png" width="700" alt="MacUnzip Pro アーカイブブラウザ - ダークモード">
-</p>
-
-### アーカイブ作成（6 フォーマット + AES-256 暗号化）
-
-<p align="center">
-  <img src="Assets/screenshots/creation.png" width="700" alt="MacUnzip Pro アーカイブ作成">
+  <img src="Assets/screenshots/pro-browser-light.svg" width="700" alt="MacUnzip Pro アーカイブブラウザ - ライトモード">
 </p>
 
 ---
