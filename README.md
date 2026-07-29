@@ -1,72 +1,129 @@
-# 🗜️ MacUnzip-Lite <a name="readme-top"></a>
+<p align="center">
+  <img src="Assets/logo-v2.png" width="128" height="128" alt="MacUnzip Logo">
+</p>
 
-[![GitHub stars](https://img.shields.io/github/stars/smkzw/MacUnzip-Lite.svg)](https://github.com/smkzw/MacUnzip-Lite/stargazers)
-[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-macOS_26+-lightgray.svg)](#)
-[![Arch](https://img.shields.io/badge/arch-Apple_Silicon-orange.svg)](#)
-[![Swift](https://img.shields.io/badge/Swift-6.2-orange.svg)](#)
+<h1 align="center">MacUnzip Lite</h1>
 
 <p align="center">
-  <strong>免费开源的 macOS 解压工具 · 原生 Swift · 隐私优先 · 社区驱动</strong><br>
-  <em>支持 ZIP / TAR / GZ 格式解压</em>
+  <strong>Free & open-source macOS archive extractor. Native Swift. Privacy-first.</strong><br>
+  <em>ZIP / TAR / GZ — fast, safe, zero telemetry.</em>
+</p>
+
+<p align="center">
+  <a href="https://github.com/smkzw/MacUnzip-Lite/releases/latest"><img src="https://img.shields.io/badge/Download-Latest_Release-blue?style=for-the-badge" alt="Download"></a>
+  &nbsp;
+  <a href="https://gerymk.qd.je/en.html"><img src="https://img.shields.io/badge/Upgrade_to_Pro-$1.99-8B5CF6?style=for-the-badge" alt="Upgrade to Pro"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/smkzw/MacUnzip-Lite?style=social" alt="Stars">
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License">
+  <img src="https://img.shields.io/badge/platform-macOS_26+-lightgray" alt="Platform">
+  <img src="https://img.shields.io/badge/chip-Apple_Silicon-orange" alt="Apple Silicon">
+  <img src="https://img.shields.io/badge/Swift-6.2-red" alt="Swift 6.2">
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> | <a href="README_zh.md">中文</a> | <a href="README_ja.md">日本語</a> | <a href="README_ko.md">한국어</a>
 </p>
 
 ---
 
-## 🌟 为什么选择 MacUnzip-Lite？
+## Why MacUnzip Lite?
 
-macOS 上的大多数解压工具都存在以下问题：
-- ❌ **Electron 封装应用**占用 400MB+ RAM
-- ❌ **陈旧 GUI**包裹命令行二进制文件且无安全审查
-- ❌ **订阅制服务**每月收费基础功能
+Most macOS archive tools are either bloated Electron wrappers (400 MB+ RAM), outdated GUIs around unverified CLI binaries, or subscription traps charging monthly for basic extraction.
 
-**MacUnzip-Lite 完全不同。** 完全用原生 Swift 6.2 构建，提供：
-- ⚡ **秒速解压** — 零等待，零臃肿
-- 🔒 **安全第一设计** — 路径穿越防护、符号链接拒绝、资源预算限制
-- 💰 **真正免费** — 解压功能永久免费
+**MacUnzip Lite is different.** Pure native Swift 6.2, built for Apple Silicon:
 
----
-
-## 🎯 包含的功能
-
-### 支持的解压格式
-
-| 格式 | 读取 | 写入 | 加密 |
-|--------|------|-------|---------|
-| ZIP | ✅ | ❌ | ❌ |
-| TAR | ✅ | ❌ | ❌ |
-| GZ | ✅ | ❌ | ❌ |
-
-### 额外功能
-
-- **基础文件浏览** — 查看压缩包内文件列表和目录结构
-- **格式检测** — 自动识别压缩包类型
-- **零追踪记录** — 我们不会收集任何数据，仅此而已
+- **Instant extraction** — zero wait, zero bloat, ~30 MB memory
+- **Security-hardened** — path traversal protection, symlink rejection, resource budgets
+- **Truly free** — extraction is free forever, no trial, no nag screens
+- **Zero telemetry** — no analytics, no network calls, no crash reporting. Period.
 
 ---
 
-## 🆕 专业版有什么用？
+## Supported Formats (Lite)
 
-需要更多格式、**创建**压缩包、加密文件或获取 Finder 集成？
+| Format | Extract | Create | Encrypt |
+|--------|---------|--------|---------|
+| ZIP | Yes | — | — |
+| TAR | Yes | — | — |
+| GZ | Yes | — | — |
 
-**MacUnzip Pro** 一次性付费 **$1.99**（限时特惠，原价 $9.99）解锁：
-
-- 📂 解压 RAR / 7z / DMG / ISO 等 40+ 格式
-- 📦 创建 ZIP/7z/RAR/TAR 压缩包（6 种格式）
-- 🔐 AES-256 加密支持
-- 👁️ 媒体预览（图片/视频/PDF/代码）
-- 🪆 嵌套压缩包浏览
-- 🖱️ Finder 右键扩展菜单
-- ⚡ QuickLook 插件即时预览
-- 💾 崩溃恢复（日志化解压）
-
-👉 **立即升级**: [https://gerymk.qd.je/](https://gerymk.qd.je/)
+> Need **40+ formats** including RAR, 7z, DMG, ISO? [Upgrade to Pro](https://gerymk.qd.je/en.html) for $1.99 one-time.
 
 ---
 
-## 🛠️ 安装
+## Pro Screenshots
 
-### 方案 A：从源码构建（推荐开发者）
+MacUnzip **Pro** is the full-featured commercial version. Here's what you get when you upgrade:
+
+### Welcome Screen
+
+<p align="center">
+  <img src="Assets/screenshots/welcome.png" width="700" alt="MacUnzip Pro Welcome Screen">
+</p>
+
+### Archive Browser with Media Preview (Dark Mode)
+
+<p align="center">
+  <img src="Assets/screenshots/media_dark.png" width="700" alt="MacUnzip Pro Archive Browser - Dark Mode">
+</p>
+
+### Create Archives (6 Formats + AES-256 Encryption)
+
+<p align="center">
+  <img src="Assets/screenshots/creation.png" width="700" alt="MacUnzip Pro Create Archive">
+</p>
+
+---
+
+## Lite vs Pro
+
+| Feature | Lite (Free) | Pro ($1.99) |
+|---------|:-----------:|:-----------:|
+| Extract ZIP/TAR/GZ | Yes | Yes |
+| 40+ formats (RAR, 7z, DMG, ISO...) | — | Yes |
+| Create archives | — | Yes (6 formats) |
+| AES-256 encryption | — | Yes |
+| In-app media preview | — | Yes (video/PDF/code) |
+| Nested archive browsing | — | Yes |
+| Finder right-click integration | — | Yes |
+| QuickLook plugin | — | Yes |
+| Crash recovery (journal) | — | Yes |
+| CJK filename auto-detect | — | Yes |
+| Security hardening (8 layers) | Yes | Yes |
+| Offline license (Ed25519) | N/A | Yes |
+| Telemetry | Zero | Zero |
+| Price | **Free** | **$1.99 once** |
+
+<p align="center">
+  <a href="https://gerymk.qd.je/en.html">
+    <img src="https://img.shields.io/badge/Get_Pro_Now-$1.99_(80%25_off)-8B5CF6?style=for-the-badge&logo=apple" alt="Get MacUnzip Pro">
+  </a>
+</p>
+
+> **$1.99** one-time (launch promo, normally $9.99). Lifetime license. One Mac. No subscription. No upsell. Offline Ed25519 verification — zero phone-home.
+
+---
+
+## Security Architecture
+
+Every archive is treated as potentially hostile. Lite shares the same security core as Pro:
+
+| Defense Layer | Mechanism |
+|---------------|-----------|
+| Path traversal | Rejects `..`, absolute paths, control characters |
+| Symlink attacks | Full pre-scan; any symlink aborts extraction |
+| Resource bombs | Budgets: compression ratio, expanded size, entry count, depth |
+| Atomic writes | Temp file → fsync → rename; auto-cleanup on failure |
+| Process isolation | External tools via explicit argv arrays (no shell injection) |
+
+---
+
+## Installation
+
+### Build from Source
 
 ```bash
 git clone https://github.com/smkzw/MacUnzip-Lite.git
@@ -74,97 +131,49 @@ cd MacUnzip-Lite
 open MacUnzipLite.xcodeproj
 ```
 
-在 Xcode 26+（需要 Apple Silicon Mac）:
-1. 选择 scheme `MacUnzipLite`
-2. 选择你的 Mac 为目标
-3. 按下 ⌘R 构建运行
+**Requirements:** macOS 26+, Apple Silicon (M1 or later), Xcode 26+
 
-### 方案 B：下载预编译版本（即将推出）
+In Xcode: select scheme `MacUnzipLite` → target your Mac → press **Cmd+R**.
 
-我们正在准备签名的二进制包。请关注公告。
+### Download Pre-built (Coming Soon)
 
----
-
-## 🔒 安全架构
-
-与其他通用压缩包工具不同，MacUnzip-Lite 将每个压缩包视为潜在恶意威胁：
-
-| 防护层 | 机制 |
-|--------------|-----------|
-| **路径穿越防护** | 拒绝 `..`、绝对路径、控制字符 |
-| **符号链接攻击保护** | 全量预扫描；发现符号链接立即中止 |
-| **资源预算限制** | 限制展开体积、条目数、目录深度 |
-| **原子写入** | 写临时文件 → fsync → 重命名；失败自动清理 |
-| **进程隔离** | 外部工具通过显式 argv 数组调用 |
-
-这正是我们提供**免费解压**的原因——先建立信任，再推广高级功能。
+Signed binary releases are being prepared. Watch [Releases](https://github.com/smkzw/MacUnzip-Lite/releases) for updates.
 
 ---
 
-## 🤝 贡献
+## Contributing
 
-欢迎社区贡献！以下是您可以参与的方式：
+We welcome community contributions!
 
-### 🐛 Bug 报告
-使用 GitHub Issues 报告问题。请包含：
-- 复现步骤
-- 预期 vs 实际行为
-- macOS 版本和 MacUnzip-Lite 版本
-
-### 💡 功能建议
-使用 GitHub Discussions 提交新功能想法。投票高的增加优先级。
-
-### 🧑‍💻 代码贡献
-详见 [CONTRIBUTING.md](CONTRIBUTING.md) 开发设置说明。
+- **Bug reports** → [GitHub Issues](https://github.com/smkzw/MacUnzip-Lite/issues) (include repro steps, macOS version)
+- **Feature ideas** → [GitHub Discussions](https://github.com/smkzw/MacUnzip-Lite/discussions)
+- **Code** → See [CONTRIBUTING.md](CONTRIBUTING.md) for dev setup
 
 ---
 
-## 📸 界面预览
+## License
 
-**立即构建本地版本以查看真实 UI！** 我们在积极收集首批用户的屏幕截图用于发布。
+This project is licensed under the **[MIT License](LICENSE)**.
 
----
-
-## 🙏 致谢与认可
-
-- **基础架构**: 受 The Unarchiver 和 Keka 启发
-- **压缩库**: minizip, libarchive, 7-zip
-- **设计灵感**: Apple Human Interface Guidelines
-- **贡献者**: 详见 [GitHub Contributors](https://github.com/smkzw/MacUnzip-Lite/graphs/contributors)
+You are free to use, modify, and redistribute — commercially or personally.
 
 ---
 
-## 📄 授权协议
+## Support This Project
 
-本项目根据 **[MIT 授权协议](LICENSE)** 发布。
+MacUnzip Lite is free forever. Pro funds development. If Lite helps you:
 
-您可自由：
-- 个人或商业用途
-- 修改并重新分发
-- 销售修改版本（建议署名但不强制）
+1. **Star this repo** — visibility helps enormously
+2. **Share with friends** — word of mouth matters
+3. **Upgrade to Pro** — unlock 40+ formats, creation, encryption, preview
 
-详见完整授权文本。
-
----
-
-## 💝 支持本项目
-
-MacUnzip-Lite **永久免费**,但 Pro 版本资助开发。如果您喜欢使用 Lite 版：
-
-1. ⭐ **Star 此仓库** — 增加可见度
-2. 🔄 **分享给朋友** — 口碑营销帮助大
-3. 📦 **考虑 Pro 升级** — 解锁创建功能和更多格式
-
-感谢您对开源软件的支持！
+<p align="center">
+  <a href="https://gerymk.qd.je/en.html"><strong>Upgrade to MacUnzip Pro — $1.99</strong></a>
+</p>
 
 ---
 
-<div align="center">
-
-**为 macOS 社区 ❤️ 打造**
-
-⚡ 原生性能 · 🛡️ 安全优先 · 💯 开源免费
-
-[从源码构建](#-安装) | [升级到 Pro](https://gerymk.qd.je/)
-
-</div>
+<p align="center">
+  <sub>Built with care for the macOS community. Native performance. Security-first. Open source.</sub><br>
+  <sub>© 2026 MacUnzip · <a href="https://gerymk.qd.je/">Official Website</a> · <a href="https://github.com/smkzw/MacUnzip-Lite">GitHub</a></sub>
+</p>
