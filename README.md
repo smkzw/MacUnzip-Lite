@@ -1,3 +1,9 @@
+> [!WARNING]
+> **This repository is archived and superseded by [smkzw/Mac-Unzip](https://github.com/smkzw/Mac-Unzip).**
+> MacUnzip (Mac 解霸) is now 100% free and open-source under the MIT license (v2.0+ with full archive browsing, preview, extraction, creation, AES-256 encryption, Finder & QuickLook extensions). Please use **[smkzw/Mac-Unzip](https://github.com/smkzw/Mac-Unzip)** instead.
+
+---
+
 <p align="center">
   <img src="Assets/logo-v2.png" width="128" height="128" alt="MacUnzip Logo">
 </p>

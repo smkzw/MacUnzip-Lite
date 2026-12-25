@@ -1,3 +1,9 @@
+> [!WARNING]
+> **本仓库已归档，已被主仓库 [smkzw/Mac-Unzip](https://github.com/smkzw/Mac-Unzip) 全面取代。**
+> Mac 解霸（MacUnzip）现已基于 MIT 协议全面免费开源（v2.0+ 包含完整浏览、预览、解压、创建、AES-256 加密及 Finder/QuickLook 扩展，无任何付费墙）。请前往 **[smkzw/Mac-Unzip](https://github.com/smkzw/Mac-Unzip)** 获取最新版本。
+
+---
+
 <p align="center">
   <img src="Assets/logo-v2.png" width="128" height="128" alt="MacUnzip Logo">
 </p>
